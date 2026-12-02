@@ -1,0 +1,5 @@
+{
+  "name": "aurora-marketplace",
+  "owner": { "name": "rickthestig" },
+  "plugins": [{ "name": "aurora", "source": "./" }]
+}
